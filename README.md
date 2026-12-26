@@ -2,14 +2,14 @@
 
 # Hi, I'm Joey 👋
 
-**CS · Systems · GPU Computing (CUDA / PMPP) · Deep Learning**
+**AI Systems & HPC · Computer Architecture · GPU Computing (CUDA / HIP)**
 
 <p>
   <a href="https://Joey060403.github.io/my-notes/">
     <img src="https://img.shields.io/badge/Knowledge_Base-MkDocs-526CFE?style=flat-square&logo=materialformkdocs&logoColor=white" alt="Knowledge Base" />
   </a>
   <a href="https://github.com/Joey060403?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-CUDA_%7C_Systems_%7C_DL-111827?style=flat-square&logo=nvidia&logoColor=76B900" alt="Focus" />
+    <img src="https://img.shields.io/badge/Focus-Systems_%7C_GPU_%7C_AI_Infra-111827?style=flat-square&logo=nvidia&logoColor=76B900" alt="Focus" />
   </a>
   <a href="https://github.com/Joey060403?tab=followers">
     <img src="https://img.shields.io/github/followers/Joey060403?style=flat-square&color=374151&labelColor=111827" alt="Followers" />
@@ -22,11 +22,19 @@
 
 ### About Me
 
-- ⚡ Diving into **GPU Architecture & Parallel Computing** (*Programming Massively Parallel Processors* / CUDA)
-- 🖥️ Building fundamentals in **Computer Systems** (CS:APP, C/C++, cache & memory optimization)
-- 🧠 Studying **Deep Learning** and AI systems
-- 📚 Documenting my learning journey at **[Joey's Knowledge Base](https://Joey060403.github.io/my-notes/)**
-- ⌨️ Terminal-first workflow with **Vim** and **Linux**
+- 🎓 Undergraduate transitioning from Exploration Technology & Engineering to **Computer Systems, HPC & AI Systems**
+- 🖥️ Building systems fundamentals via **CMU 15-213 / CS:APP** (completed Bomb, Attack & Cache Labs; currently working on Shell Lab)
+- ⚡ Studying **GPU Architecture & Parallel Computing** (*PMPP* — CUDA/HIP programming model, memory hierarchy, reduction & convolution)
+- 🔧 Exploring **heterogeneous AI inference optimization** (C++, HIP & kernel fusion on Hygon DCU) and **KV Cache / memory bottlenecks**
+- 📚 Documenting study notes and experiments at **[Joey's Knowledge Base](https://Joey060403.github.io/my-notes/)**
+
+---
+
+### Research & Engineering Interests
+
+- **Computer Architecture & Systems**: Memory hierarchy, cache optimization, microarchitecture, hardware–software co-design
+- **GPU & Heterogeneous Computing**: CUDA / HIP kernel optimization, SIMT execution, CPU / GPU / NPU / TPU architectural trade-offs
+- **AI Systems & Security**: Inference acceleration, kernel fusion, KV Cache memory efficiency, system & hardware security
 
 ---
 
@@ -39,7 +47,7 @@
     <img src="https://skillicons.dev/icons?i=c,cpp,py,pytorch,linux,vim,git,cmake,bash&theme=dark" alt="Tech Stack" />
   </picture>
   <br /><br />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
+  <img src="https://img.shields.io/badge/CUDA_%2F_HIP-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA / HIP" />
   <img src="https://img.shields.io/badge/MkDocs_Material-526CFE?style=flat-square&logo=materialformkdocs&logoColor=white" alt="MkDocs Material" />
 </div>
 
@@ -49,10 +57,10 @@
 
 | Repository | Description | Focus |
 | :--- | :--- | :--- |
-| [**my-notes**](https://github.com/Joey060403/my-notes) | Personal technical knowledge base published via GitHub Pages ([Live Site](https://Joey060403.github.io/my-notes/)) | `MkDocs` `CUDA` `Deep Learning` |
-| [**PMPP_solution**](https://github.com/Joey060403/PMPP_solution) | Solutions & study notes for *Programming Massively Parallel Processors* | `CUDA` `GPU` `Parallel Computing` |
-| [**csapp-cachelab**](https://github.com/Joey060403/csapp-cachelab) | CMU 15-213 / CS:APP Cache Lab — cache simulator & matrix transpose optimization | `C` `Systems` `Architecture` |
-| [**dotfiles**](https://github.com/Joey060403/dotfiles) | Personal Vim and development environment configurations | `Vim` `Linux` `Workflow` |
+| [**csapp-cachelab**](https://github.com/Joey060403/csapp-cachelab) | CMU 15-213 Cache Lab in C — cache simulator & 32×32 transpose (`1183 → 343` misses) | `C` `Systems` `Cache` |
+| [**PMPP_solution**](https://github.com/Joey060403/PMPP_solution) | CUDA exercises & study notes for *Programming Massively Parallel Processors* | `CUDA` `GPU` `Parallel Computing` |
+| [**my-notes**](https://github.com/Joey060403/my-notes) | Personal technical knowledge base published via GitHub Pages ([Live Site](https://Joey060403.github.io/my-notes/)) | `MkDocs` `PMPP` `AI Systems` |
+| [**dotfiles**](https://github.com/Joey060403/dotfiles) | Lightweight Vim & terminal development configuration | `Vim` `Linux` `Workflow` |
 
 ---
 
@@ -81,11 +89,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joey060403&theme=default" />
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joey060403&theme=tokyonight" alt="Joey's Contribution Activity" />
   </picture>
-  <!-- Once GitHub Actions is unlocked and the snake workflow runs, you can switch to the snake SVG:
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joey060403/Joey060403/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joey060403/Joey060403/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Joey060403/Joey060403/output/github-contribution-grid-snake.svg" />
-  </picture>
-  -->
 </div>
