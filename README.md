@@ -77,8 +77,15 @@
 
 <div align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joey060403&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joey060403&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joey060403&theme=tokyonight" alt="Joey's Contribution Activity" />
+  </picture>
+  <!-- Once GitHub Actions is unlocked and the snake workflow runs, you can switch to the snake SVG:
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joey060403/Joey060403/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joey060403/Joey060403/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Joey060403/Joey060403/output/github-contribution-grid-snake.svg" />
   </picture>
+  -->
 </div>
