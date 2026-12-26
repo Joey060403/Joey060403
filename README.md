@@ -2,14 +2,14 @@
 
 # Hi, I'm Joey 👋
 
-**AI Infra · Heterogeneous Computing · LLM Inference Systems**
+**CS · Systems · GPU Computing (CUDA / PMPP) · Deep Learning**
 
 <p>
   <a href="https://Joey060403.github.io/my-notes/">
     <img src="https://img.shields.io/badge/Knowledge_Base-MkDocs-526CFE?style=flat-square&logo=materialformkdocs&logoColor=white" alt="Knowledge Base" />
   </a>
   <a href="https://github.com/Joey060403?tab=repositories">
-    <img src="https://img.shields.io/badge/Track-CUDA_%7C_Triton_%7C_C++17_%7C_vLLM-111827?style=flat-square&logo=nvidia&logoColor=76B900" alt="Track" />
+    <img src="https://img.shields.io/badge/Focus-CUDA_%7C_Systems_%7C_DL-111827?style=flat-square&logo=nvidia&logoColor=76B900" alt="Focus" />
   </a>
   <a href="https://github.com/Joey060403?tab=followers">
     <img src="https://img.shields.io/github/followers/Joey060403?style=flat-square&color=374151&labelColor=111827" alt="Followers" />
@@ -22,23 +22,11 @@
 
 ### About Me
 
-- ⚡ Focusing on **AI Infrastructure & Heterogeneous Computing** — GPU/DCU architecture, parallel computing (*PMPP* / CUDA), and low-level kernel optimization
-- 🔧 Building towards **LLM Inference Systems** — from C++17 inference engines (`NanoInfer`) to industrial serving (`vLLM V1`, PagedAttention, PD Disaggregation, Speculative Decoding)
-- 🖥️ Strong grounding in **Computer Systems** (CS:APP, C/C++, cache & memory hierarchy)
-- 📚 Documenting my engineering notes at **[Joey's Knowledge Base](https://Joey060403.github.io/my-notes/)**
-- ⌨️ Terminal-first workflow with **Vim** & **Linux**
-
----
-
-### AI Infra Engineering Roadmap
-
-| Stage | Focus | Key Milestones | Status |
-| :---: | :--- | :--- | :---: |
-| **01** | **Heterogeneous AI Deployment** | Real-world DCU/GPU inference optimization (Seismic Fault Segmentation, sub-second latency) | 🟢 Active |
-| **02** | **Cross-Chip Operator Optimization** | GEMM, Softmax & FlashAttention across CPU / GPU / DCU / NPU / TPU (`PMPP` & C++ benchmarks) | 🟡 In Progress |
-| **03** | **LLM Inference Engine (`NanoInfer`)** | Pure C++17 cross-chip inference engine from scratch (`Qwen2.5-0.5B`) | ⚪ Planned |
-| **04** | **Industrial Serving (`vLLM V1`)** | PagedAttention, PD Disaggregation, Speculative Decoding, MLA, MXFP4, MoE | ⚪ Planned |
-| **05** | **Tile DSL & Open-Source PRs** | FlashAttention in Triton, kernel benchmarks & contributing to `vLLM` | ⚪ Planned |
+- ⚡ Diving into **GPU Architecture & Parallel Computing** (*Programming Massively Parallel Processors* / CUDA)
+- 🖥️ Building fundamentals in **Computer Systems** (CS:APP, C/C++, cache & memory optimization)
+- 🧠 Studying **Deep Learning** and AI systems
+- 📚 Documenting my learning journey at **[Joey's Knowledge Base](https://Joey060403.github.io/my-notes/)**
+- ⌨️ Terminal-first workflow with **Vim** and **Linux**
 
 ---
 
@@ -52,8 +40,6 @@
   </picture>
   <br /><br />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/Triton-0EA5E9?style=flat-square" alt="Triton" />
-  <img src="https://img.shields.io/badge/vLLM-6366F1?style=flat-square" alt="vLLM" />
   <img src="https://img.shields.io/badge/MkDocs_Material-526CFE?style=flat-square&logo=materialformkdocs&logoColor=white" alt="MkDocs Material" />
 </div>
 
@@ -63,9 +49,9 @@
 
 | Repository | Description | Focus |
 | :--- | :--- | :--- |
-| [**my-notes**](https://github.com/Joey060403/my-notes) | Personal technical knowledge base published via GitHub Pages ([Live Site](https://Joey060403.github.io/my-notes/)) | `MkDocs` `CUDA` `AI Infra` |
+| [**my-notes**](https://github.com/Joey060403/my-notes) | Personal technical knowledge base published via GitHub Pages ([Live Site](https://Joey060403.github.io/my-notes/)) | `MkDocs` `CUDA` `Deep Learning` |
 | [**PMPP_solution**](https://github.com/Joey060403/PMPP_solution) | Solutions & study notes for *Programming Massively Parallel Processors* | `CUDA` `GPU` `Parallel Computing` |
-| [**csapp-cachelab**](https://github.com/Joey060403/csapp-cachelab) | CMU 15-213 / CS:APP Cache Lab — cache simulator & matrix transpose optimization | `C` `Systems` `Cache` |
+| [**csapp-cachelab**](https://github.com/Joey060403/csapp-cachelab) | CMU 15-213 / CS:APP Cache Lab — cache simulator & matrix transpose optimization | `C` `Systems` `Architecture` |
 | [**dotfiles**](https://github.com/Joey060403/dotfiles) | Personal Vim and development environment configurations | `Vim` `Linux` `Workflow` |
 
 ---
