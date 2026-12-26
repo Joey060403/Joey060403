@@ -68,14 +68,14 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Joey060403&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Joey060403&show_icons=true&theme=default&hide_border=true" />
-    <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Joey060403&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Joey's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Joey060403&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Joey060403&theme=default" />
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Joey060403&theme=tokyonight" alt="Joey's GitHub Stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Joey060403&theme=tokyonight&hide_border=true&background=0d1117" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Joey060403&theme=default&hide_border=true" />
-    <img height="165" src="https://streak-stats.demolab.com?user=Joey060403&theme=tokyonight&hide_border=true&background=0d1117" alt="Joey's GitHub Streak" />
+    <img height="175" src="https://streak-stats.demolab.com?user=Joey060403&theme=tokyonight&hide_border=true&background=0d1117" alt="Joey's GitHub Streak" />
   </picture>
 </div>
 
