@@ -23,10 +23,10 @@
 ### About Me
 
 - 🎓 Undergraduate transitioning from Exploration Technology & Engineering to **Computer Systems, HPC & AI Systems**
-- 🖥️ Building systems fundamentals via **CMU 15-213 / CS:APP** (completed Bomb, Attack & Cache Labs; currently working on Shell Lab)
-- ⚡ Studying **GPU Architecture & Parallel Computing** (*PMPP* — CUDA/HIP programming model, memory hierarchy, reduction & convolution)
-- 🔧 Exploring **heterogeneous AI inference optimization** (C++, HIP & kernel fusion on Hygon DCU) and **KV Cache / memory bottlenecks**
-- 📚 Documenting study notes and experiments at **[Joey's Knowledge Base](https://Joey060403.github.io/my-notes/)**
+- 🖥️ **Low-level Systems (C / Linux)**: Built a cache simulator and optimized 32×32 matrix transpose cache misses (`1183 → 343`), binary/ROP analysis, and Unix shell process control
+- ⚡ **GPU & Parallel Computing (CUDA / HIP)**: Kernel implementations and performance analysis across memory hierarchy, parallel reduction, and convolution
+- 🔧 **Heterogeneous AI Inference**: Seismic fault segmentation inference optimization on Hygon DCU (`gfx936`) with C++, HIP & kernel fusion; exploring KV Cache and memory bottlenecks
+- 📚 Technical notes & experiment write-ups at **[Joey's Knowledge Base](https://Joey060403.github.io/my-notes/)**
 
 ---
 
@@ -57,8 +57,8 @@
 
 | Repository | Description | Focus |
 | :--- | :--- | :--- |
-| [**csapp-cachelab**](https://github.com/Joey060403/csapp-cachelab) | CMU 15-213 Cache Lab in C — cache simulator & 32×32 transpose (`1183 → 343` misses) | `C` `Systems` `Cache` |
-| [**PMPP_solution**](https://github.com/Joey060403/PMPP_solution) | CUDA exercises & study notes for *Programming Massively Parallel Processors* | `CUDA` `GPU` `Parallel Computing` |
+| [**csapp-cachelab**](https://github.com/Joey060403/csapp-cachelab) | Cache simulator & 32×32 matrix transpose optimization in C (`1183 → 343` misses) | `C` `Systems` `Cache` |
+| [**PMPP_solution**](https://github.com/Joey060403/PMPP_solution) | CUDA kernel implementations & GPU parallel computing notes (reduction, convolution, memory) | `CUDA` `GPU` `Parallel Computing` |
 | [**my-notes**](https://github.com/Joey060403/my-notes) | Personal technical knowledge base published via GitHub Pages ([Live Site](https://Joey060403.github.io/my-notes/)) | `MkDocs` `PMPP` `AI Systems` |
 | [**dotfiles**](https://github.com/Joey060403/dotfiles) | Lightweight Vim & terminal development configuration | `Vim` `Linux` `Workflow` |
 
